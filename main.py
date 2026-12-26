@@ -1,4 +1,8 @@
-"""Write the entry text."""
+"""Write the entry text: one sentence, at most 200 characters.
+
+The umbrella pleads its case: a hundred drizzles survived, then a
+sideways storm and a sprint through a puddle, used as a parachute.
+"""
 import os
 
 TEXT = "In my defense, I survived a hundred drizzles, but nobody warned me today's storm would attack sideways while you sprinted through a puddle using me as a parachute."
